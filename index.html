@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in and Sign Up form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/fb2fb3f234.js" crossorigin="anonymous"></script>
+    
+
+</head>
+<div class="background">/*we added a  container to hold the background  image */
+
+</div>
+    <div class="form-box">
+        <h1 id="title">Sign Up</h1>
+        <form>
+            <div class="input-group">
+                <i class="fa fa-user"></i>
+                <input type="text" id="namefield" placeholder="name" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+            </div>
+
+           <p>Forgot Password? <a href="#">Click Here</a></p>
+
+           <div class="btn-field">
+            <button type="button" id="signupBtn">Sign Up</button>
+            <button type="button" id="signinBtn" class="disable">Sign In</button>
+
+           </div>
+
+        
+            
+        </form>
+
+    </div>
+    
+<script>
+
+    let signupBtn = document.getElementById('signupBtn');
+    let signinBtn = document.getElementById('signinBtn');
+    let title = document.getElementById('title');
+    let namefield = document.getElementById('namefield');
+
+    signinBtn.onclick = function(){
+        namefield.style.maxHeight = "0px";
+        title.innerHTML = "Sign In";
+        signupBtn.classList.add("disable");
+        signinBtn.classList.remove("disable");
+    }
+
+    signupBtn.onclick = function(){
+        namefield.style.maxHeight = "60px";
+        title.innerHTML = "Sign Up";
+        signupBtn.classList.remove("disable");
+        signinBtn.classList.add("disable");
+    }
+
+</script>
+
+
+</body>
+</html>

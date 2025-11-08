@@ -1,0 +1,166 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Poppins', sans-serif;
+    background: #f2f2f2;
+}
+.background{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url('Gazelle.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(2px);  /*adds a blur effect to the background image*/
+    z-index: -1;  /*ensures the background stays behind other content*/
+}
+
+.form-box{
+    width: 90%;
+    padding: 450px;
+    position: absolute;
+    max-width: 450px;
+    box-sizing: border-box; /*centers the form box*/
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /*centers the form box*/
+    background: #fff;
+    text-align: center;
+    padding: 50px 60px 70px ;
+}
+.form-box h1 {
+    font-size: 30px;
+    position: relative;
+    margin-bottom: 60px;
+    color: #333;
+    font-weight: 600;
+
+    /*the above styles set the font weight for the heading*/
+}
+
+.form-box h1::after {
+    content: '';
+    width: 100px;
+    height: 4px;
+    background: #332a7f;
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    transform: translateX(-50%);
+    border-radius: 2px;
+
+     /*the above styles create a decorative underline for the heading*/
+}
+.input-group {
+    width: 100%;
+    background: #eaeaea;
+    margin: 15px 0;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+
+    /*the above styles create a flexible container for the input elements*/
+}
+
+input{
+    width: 100%;
+    padding: 18px  15px;   /*the code positions the input text*/
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font-size: 16px;
+    
+    /*the above styles define the appearance of the input fields*/
+}
+
+.input-group i{
+    margin-left: 15px;
+    color: #999999; /*the above styles define the appearance of the icons within the input groups*/
+}
+
+form p a{
+    color: #0a0a0a;
+    text-decoration: none;
+}
+
+.button-fields{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.button-fields button{
+    flex-basis: 48%;
+    background: #332a7f;
+    color: #fff;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+    
+    /*the above styles define the appearance of the buttons within the button fields container*/
+}
+.input-group i{
+    margin-left: 15px;
+    color: #333; /*the above styles define the appearance of the icons within the input groups*/
+}
+
+.btn-field button.disable{
+    background: #eaeaea;
+    cursor: not-allowed;
+    color: #555;
+    
+    /*the above styles define the appearance of disabled buttons*/
+}
+.input-field{
+    margin-top: 20px;
+    text-align: left;
+    font-size: 14px;
+    color: #555;
+    max-height: 65px;
+    transition: max-height 0.3s ease;
+    overflow: hidden;
+    background: #eaeaea;
+    border-radius: 3px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+
+}
+form p{
+    font-size: 14px;
+    color: #555;
+    text-align: left;
+}
+.btn-field{
+    margin-top: 20px;
+    text-align: left;
+    width: 100%;
+    display: flex;
+    justify-content: space-between
+;
+}
+.btn-field button{
+    flex-basis: 48%;
+    background: #332a7f;
+    color: #fff;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.input-group{
+    margin-left: 15px;
+    color: #333; /*the above styles define the appearance of the icons within the input groups*/
+    height: 38px;
+}
